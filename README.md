@@ -16,7 +16,7 @@ Sistemas embebidos (ESP32 / electrónica) · Desarrollo de videojuegos · Softwa
 
 ---
 
-## 🚀 Proyecto Destacado / Featured Project
+##   Proyecto Destacado / Featured Project
 
 ### 📟 [esp32-gyro-led-matrix](https://github.com/kostamendez/esp32-gyro-led-matrix)
 * **🇪🇸 Español:** Control interactivo de una matriz LED (MAX7219) mediante un giroscopio/acelerómetro **MPU-6050** y microcontrolador **ESP32**, desarrollado con arquitectura modular.
@@ -26,7 +26,7 @@ Sistemas embebidos (ESP32 / electrónica) · Desarrollo de videojuegos · Softwa
 
 ---
 
-## 🛠️ Stack y Herramientas / Tech Stack & Tools
+##   Stack y Herramientas / Tech Stack & Tools
 
 **Lenguajes / Languages:**
 
