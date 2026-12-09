@@ -8,7 +8,7 @@ Sistemas embebidos (ESP32 / electrónica) · Desarrollo de videojuegos · Softwa
 *Embedded Systems (ESP32 / Electronics) · Game Development · Modular Software*
 
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0002--1231--0826-A6CE39?style=for-the-badge&logo=orcid&logoColor=white)](https://orcid.org/0009-0002-1231-0826)
-[![Repositories](https://img.shields.io/badge/Repositories-kostamendez-181717?style=for-the-badge&logo=github)](https://github.com/kostamendez?tab=repositories)
+[![Repositories](https://img.shields.io/badge/Repositories-kostamendez-0969DA?style=for-the-badge&logo=github&logoColor=white)](https://github.com/kostamendez?tab=repositories)
 ![GitHub followers](https://img.shields.io/github/followers/kostamendez?style=for-the-badge)
 ![Discord](https://img.shields.io/discord/1416573456140599450?style=for-the-badge&logo=discord&logoColor=white&label=Discord)
 
@@ -16,17 +16,17 @@ Sistemas embebidos (ESP32 / electrónica) · Desarrollo de videojuegos · Softwa
 
 ---
 
-##   Proyecto Destacado / Featured Project
+## Proyecto Destacado / Featured Project
 
-### 📟 [esp32-gyro-led-matrix](https://github.com/kostamendez/esp32-gyro-led-matrix)
-* **🇪🇸 Español:** Control interactivo de una matriz LED (MAX7219) mediante un giroscopio/acelerómetro **MPU-6050** y microcontrolador **ESP32**, desarrollado con arquitectura modular.
-* **🇬🇧 English:** Interactive control of an LED matrix (MAX7219) driven by an **MPU-6050** gyroscope/accelerometer and an **ESP32** microcontroller, built with a modular architecture.
+### [esp32-gyro-led-matrix](https://github.com/kostamendez/esp32-gyro-led-matrix)
+* **Español:** Control interactivo de una matriz LED (MAX7219) mediante un giroscopio/acelerómetro **MPU-6050** y microcontrolador **ESP32**, desarrollado con arquitectura modular.
+* **English:** Interactive control of an LED matrix (MAX7219) driven by an **MPU-6050** gyroscope/accelerometer and an **ESP32** microcontroller, built with a modular architecture.
 
 `ESP32` · `MPU-6050` · `MAX7219` · `C++` · `PlatformIO`
 
 ---
 
-##   Stack y Herramientas / Tech Stack & Tools
+## Stack y Herramientas / Tech Stack & Tools
 
 **Lenguajes / Languages:**
 
@@ -46,18 +46,18 @@ Sistemas embebidos (ESP32 / electrónica) · Desarrollo de videojuegos · Softwa
 
 ---
 
-## 💡 Áreas de Enfoque / Focus Areas
+## Áreas de Enfoque / Focus Areas
 
-* 🔌 **Electrónica y Sistemas Embebidos / Electronics & Embedded Systems:** Prototipado de hardware, sensores I2C, matrices LED y firmware modular en ESP32.
-* 🎮 **Desarrollo de Videojuegos / Video Game Development:** Mecánicas de juego, físicas, sistemas de combate e IA en Unity con C#.
-* 💻 **Software y Datos / Software & Data:** Aplicaciones de escritorio/web con Python y Flet, análisis con Pandas y bases de datos en SQLite.
+* **Electrónica y Sistemas Embebidos / Electronics & Embedded Systems:** Prototipado de hardware, sensores I2C, matrices LED y firmware modular en ESP32.
+* **Desarrollo de Videojuegos / Video Game Development:** Mecánicas de juego, físicas, sistemas de combate e IA en Unity con C#.
+* **Software y Datos / Software & Data:** Aplicaciones de escritorio/web con Python y Flet, análisis con Pandas y bases de datos en SQLite.
 
 ---
 
-## 📂 Explora más / Explore More
+## Explora más / Explore More
 
-* 🔗 **Todos mis repositorios / All repositories:** [github.com/kostamendez?tab=repositories](https://github.com/kostamendez?tab=repositories)
-* 🎓 **Perfil investigador / Research profile:** [ORCID (0009-0002-1231-0826)](https://orcid.org/0009-0002-1231-0826)
+* **Todos mis repositorios / All repositories:** [github.com/kostamendez?tab=repositories](https://github.com/kostamendez?tab=repositories)
+* **Perfil investigador / Research profile:** [ORCID (0009-0002-1231-0826)](https://orcid.org/0009-0002-1231-0826)
 
 <div align="center">
 
