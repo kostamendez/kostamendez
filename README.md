@@ -26,7 +26,7 @@ Sistemas embebidos (ESP32 / electrónica) · Desarrollo de videojuegos · Softwa
 
 ---
 
-## Stack y Herramientas / Tech Stack & Tools
+## Stack Tecnológico y Herramientas / Tech Stack & Tools
 
 **Lenguajes / Languages:**
 
